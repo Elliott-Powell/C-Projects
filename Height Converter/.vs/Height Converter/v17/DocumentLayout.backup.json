@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ellio\\OneDrive\\Documents\\University\\C projects year 1\\Height Converter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B840596-A5AC-4C07-AC9B-5ABE23D59B25}|Height Converter.vcxproj|C:\\Users\\ellio\\OneDrive\\Documents\\University\\C projects year 1\\Height Converter\\Height Converter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6B840596-A5AC-4C07-AC9B-5ABE23D59B25}|Height Converter.vcxproj|solutionrelative:Height Converter.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Height Converter.cpp",
+              "DocumentMoniker": "C:\\Users\\ellio\\OneDrive\\Documents\\University\\C projects year 1\\Height Converter\\Height Converter.cpp",
+              "RelativeDocumentMoniker": "Height Converter.cpp",
+              "ToolTip": "C:\\Users\\ellio\\OneDrive\\Documents\\University\\C projects year 1\\Height Converter\\Height Converter.cpp",
+              "RelativeToolTip": "Height Converter.cpp",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAcwOMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-15T06:12:39.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

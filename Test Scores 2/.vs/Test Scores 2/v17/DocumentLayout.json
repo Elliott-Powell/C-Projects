@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ellio\\OneDrive\\Documents\\University\\C projects year 1\\Test Scores 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DE0DBC5-E8D0-4D17-9F80-D11E94E8FBDE}|Test Scores 2.vcxproj|C:\\Users\\ellio\\OneDrive\\Documents\\University\\C projects year 1\\Test Scores 2\\Test Scores 2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8DE0DBC5-E8D0-4D17-9F80-D11E94E8FBDE}|Test Scores 2.vcxproj|solutionrelative:Test Scores 2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test Scores 2.cpp",
+              "DocumentMoniker": "C:\\Users\\ellio\\OneDrive\\Documents\\University\\C projects year 1\\Test Scores 2\\Test Scores 2.cpp",
+              "RelativeDocumentMoniker": "Test Scores 2.cpp",
+              "ToolTip": "C:\\Users\\ellio\\OneDrive\\Documents\\University\\C projects year 1\\Test Scores 2\\Test Scores 2.cpp",
+              "RelativeToolTip": "Test Scores 2.cpp",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAcwFsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-15T06:20:02.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
